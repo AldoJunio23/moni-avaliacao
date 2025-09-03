@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    margin: 0;
+}
+.container {
+    background: #ffffff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 350px;
+}
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+.student-list-container {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    overflow: hidden;
+}
+.student-item {
+    padding: 12px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+.student-item:last-child {
+    border-bottom: none;
+}
+/* Nova classe para ser adicionada via Javascript nas linhas pares */
+.even-row {
+    background-color: #f2f2f2;
+}
+.explanation {
+    margin-top: 20px;
+    max-width: 410px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}

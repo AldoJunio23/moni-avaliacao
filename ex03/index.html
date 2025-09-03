@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 3 - Select Dinâmico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <label for="cursos-select">Selecione o curso:</label>
+        <select name="cursos" id="cursos-select">
+            <option value="">-- Escolha uma opção --</option>
+        </select>
+    </div>
+    <div class="explanation">
+        <h3>Solução Adotada</h3>
+        <p>
+            Para criar as opções do <code>SELECT</code> dinamicamente, primeiro selecionamos o elemento <code>&lt;select&gt;</code> pelo seu ID.
+        </p>
+        <p>
+            Em seguida, usamos o método <code>forEach</code> para percorrer cada objeto dentro do array <code>cursos</code>. Para cada curso, criamos um novo elemento <code>&lt;option&gt;</code>.
+        </p>
+        <p>
+            O texto visível da opção (<code>option.textContent</code>) é preenchido com a propriedade <code>"nome"</code> do curso, e o valor interno da opção (<code>option.value</code>) é preenchido com a propriedade <code>"codigo"</code>. Finalmente, a nova opção criada é adicionada ao <code>SELECT</code> com <code>appendChild</code>.
+        </p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

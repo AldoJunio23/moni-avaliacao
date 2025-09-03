@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 6 - Pesquisa de Atletas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Pesquisa atletas</h2>
+        <div class="search-box">
+            <input type="text" id="athlete-name" placeholder="Digite o nome do atleta">
+            <button id="search-btn">Pesquisar</button>
+        </div>
+    </div>
+    <div class="explanation">
+        <h3>Solução Adotada</h3>
+        <p>
+            Um evento de clique no botão "Pesquisar" dispara uma função que busca o nome digitado na lista de produtos JSON.
+        </p>
+        <p>
+            O método .find()é utilizado para procurar um objeto no array cujo valor da chave "nome" seja igual ao texto inserido pelo usuário (a comparação ignora diferenças entre maiúsculas e minúsculas para ser mais flexível).
+        </p>
+        <p>
+            Se um produto é encontrado, um "pop-up"</code>" (alerta) é exibido com o seu preço correspondente. Caso contrário, um alerta informa que o produto não foi encontrado.
+        </p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

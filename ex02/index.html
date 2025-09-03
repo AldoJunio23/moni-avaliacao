@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 2 - Formulário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Editar Usuário</h2>
+        <form>
+            <div class="form-group">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome">
+            </div>
+            <div class="form-group">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email">
+            </div>
+            <div class="form-group">
+                <label for="idade">Idade:</label>
+                <input type="number" id="idade">
+            </div>
+            <button type="submit">Salvar</button>
+        </form>
+    </div>
+    <div class="explanation">
+        <h3>Solução Adotada</h3>
+        <p>
+            Para preencher o formulário com os dados ao carregar a página, foi utilizado o evento <code>DOMContentLoaded</code>. Este evento garante que o script Javascript só será executado após todo o HTML da página ter sido completamente carregado e analisado pelo navegador.
+        </p>
+        <p>
+            Dentro do evento, selecionamos cada campo do formulário pelo seu <code>id</code> e atribuímos o valor correspondente do objeto <code>usuario</code> à propriedade <code>.value</code> de cada campo.
+        </p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

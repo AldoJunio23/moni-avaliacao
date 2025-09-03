@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 5 - Select de Estados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <label for="estados-select">Selecione o estado:</label>
+        <select name="estados" id="estados-select">
+            <option value="">-- Escolha uma opção --</option>
+        </select>
+    </div>
+    <div class="explanation">
+        <h3>Solução Adotada</h3>
+        <p>
+            A solução é idêntica à do exercício 3. Um script percorre o array de `estados`. Para cada estado, ele cria um elemento <code>&lt;option&gt;</code>.
+        </p>
+        <p>
+            O texto da opção (<code>textContent</code>) recebe o nome do estado (<code>estado.nome</code>), enquanto o valor da opção (<code>value</code>) recebe a sigla (<code>estado.sigla</code>). Cada opção é então adicionada ao elemento <code>SELECT</code>.
+        </p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

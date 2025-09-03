@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 4 - Tabela Dinâmica (Modificado)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Lista de Alunos</h1>
+        <div id="student-list" class="student-list-container">
+            <!-- Os dados dos alunos serão inseridos aqui pelo Javascript -->
+        </div>
+    </div>
+    <div class="explanation">
+        <h3>Solução Adotada </h3>
+        <p>
+            Os nomes dos alunos foram inseridos dinamicamente dentro de um <code>&lt;div&gt;</code> container. Para cada aluno no array JSON, um novo <code>&lt;div&gt;</code> é criado e um <strong>ID único</strong> é atribuído a ele usando o índice do loop (ex: "aluno-0", "aluno-1").
+        </p>
+        <p>
+            A estilização de cores alternadas é feita pelo Javascript. O script verifica se o índice de cada aluno é ímpar. Se for, ele adiciona uma classe CSS chamada <code>.even-row</code> àquele elemento, que por sua vez aplica uma cor de fundo diferente, criando o efeito "zebrado" sem usar a pseudoclasse <code>:nth-child</code>.
+        </p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 1 - Fetch API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>1. Explique a função FETCH do Javascript com um exemplo prático.</h1>
+        <div class="explanation">
+            <h2>O que é a função `fetch()`?</h2>
+            <p>
+                A função <code>fetch()</code> do Javascript é uma ferramenta moderna para fazer requisições de rede (como buscar dados de uma API em um servidor) de forma assíncrona. Ela retorna uma "Promise" (promessa), que representa o resultado da requisição, seja ele um sucesso ou uma falha.
+            </p>
+            <p>
+                A principal vantagem do <code>fetch</code> é sua flexibilidade e sua sintaxe mais limpa e poderosa em comparação com métodos mais antigos, como o <code>XMLHttpRequest</code>.
+            </p>
+        </div>
+        <button id="load-data">Buscar Dados de Usuários</button>
+        <div id="result-container">
+            <h2>Resultados:</h2>
+            <pre id="result"></pre>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
